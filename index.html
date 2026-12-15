@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pooja &amp; Prateek · Wedding Invitation</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;--bg:#781939;--paper:#fff2d9;--ink:#891f39;--leaf:#326d60;--gold:#ba8039;--flower:#e65a44;background:var(--bg);color:var(--ink);text-align:center;font:18px Georgia,serif}
+body.night{--bg:#061d2b;--paper:#103c43;--ink:#ffe8b6;--leaf:#77b7a5;--gold:#dcac61;--flower:#f78c88}
+main{min-height:100svh;display:grid;place-items:center;padding:48px 12px 14px;background-image:radial-gradient(#f6b85844 1px,transparent 1.5px);background-size:14px 14px}
+article{width:min(100%,580px);background:var(--paper);border:3px double var(--gold);outline:1px solid var(--gold);outline-offset:4px;padding:10px;box-shadow:0 16px 50px #18001055}
+section{border:1px solid var(--gold);border-radius:50% 50% 0 0 / 180px 180px 0 0;padding:14px 8px 28px}
+svg{display:block;width:min(100%,385px);margin:auto}
+h1{font-weight:400;font-size:clamp(56px,10svh,92px);line-height:.98;margin:18px 0;letter-spacing:-.05em}
+em{display:block;color:var(--gold);font-size:.54em;line-height:1.15}
+small,button,summary,dt{font:600 10px/1.6 system-ui;text-transform:uppercase;letter-spacing:.2em}
+p{line-height:1.55;font-size:16px;margin:14px auto;max-width:29ch}
+button,summary{cursor:pointer;color:inherit}
+button{position:absolute;top:8px;border:0;background:transparent;color:#ffe5ae;padding:6px;left:50%;transform:translateX(-50%);white-space:nowrap}
+summary{list-style:none;display:inline-block;border:1px solid var(--gold);padding:12px 20px;border-radius:40px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:' ＋'}details[open] summary:after{content:' −'}
+dl{display:flex;justify-content:space-evenly;margin:24px auto 0}
+dd{margin:0;min-height:1em}
+</style>
+<main><button onclick="this.textContent=document.body.classList.toggle('night')?'☀  Switch to Rose':'☾  Switch to Peacock'">☾ Switch to Peacock</button>
+<article><section>
+<svg viewBox="0 0 360 155" aria-hidden="true">
+<defs>
+<path id="petal" d="M0 0Q-15-13 0-26Q15-13 0 0" fill="var(--flower)" stroke="var(--gold)" stroke-width=".8"/>
+<g id="bloom"><use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/><circle r="7" fill="var(--gold)"/><circle r="3" fill="var(--paper)"/></g>
+<g id="vine">
+<path d="M18 144Q65 137 94 92T180 43M63 122Q113 130 137 90" stroke="var(--gold)" fill="none" stroke-width="2"/>
+<g fill="var(--leaf)"><path d="M60 125Q28 120 38 94Q60 100 60 125M92 95Q69 78 87 58Q98 76 92 95M119 68Q116 45 138 36Q138 54 119 68M88 122Q107 150 126 128Q107 119 88 122M142 51Q159 76 169 55Z"/></g>
+<use href="#bloom" transform="translate(69 110) scale(.57)"/><use href="#bloom" transform="translate(110 77) scale(.71)"/><use href="#bloom" transform="translate(19 142) scale(.36)"/><use href="#bloom" transform="translate(139 90) scale(.42)"/>
+</g></defs><use href="#vine"/><use href="#vine" transform="translate(360) scale(-1 1)"/><use href="#bloom" transform="translate(180 42) scale(1.18)"/>
+<text x="180" y="121" text-anchor="middle" fill="var(--gold)" font-size="26">श्री</text>
+</svg>
+<div lang="hi">पधारो म्हारे देस</div>
+<p>With the blessings of our families,<br>we invite you to our wedding.</p>
+<h1>Pooja <em>&amp;</em> Prateek</h1>
+<svg viewBox="0 0 360 42" aria-hidden="true"><path d="M70 21H290" stroke="var(--gold)"/><use href="#bloom" transform="translate(180 21) scale(.65)"/></svg>
+<p>Come dance with us, share a meal and bless our new beginning.</p>
+<details><summary>Wedding details</summary><dl><div><dt>Wedding date</dt><dd></dd></div><div><dt>Venue</dt><dd></dd></div></dl></details>
+</section></article></main></html>
