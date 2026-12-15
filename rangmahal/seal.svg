@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs><linearGradient id="a" x2=".7" y2="1"><stop stop-color="#91470e"/><stop offset=".28" stop-color="#fff1a4"/><stop offset=".52" stop-color="#d89839"/><stop offset=".83" stop-color="#fbe197"/><stop offset="1" stop-color="#965016"/></linearGradient></defs>
+<path fill="url(#a)" d="M60 2Q79 -2 88 10Q116 19 114 44Q125 61 114 77Q112 98 91 107Q69 124 48 116Q19 116 10 90Q-3 70 4 51Q4 29 26 16Q37 1 60 2"/>
+<circle cx="60" cy="60" r="50" fill="url(#a)" stroke="#935415" stroke-width="2"/>
+<circle cx="60" cy="60" r="45" stroke="#9a621f" fill="none" stroke-width="3" stroke-dasharray="1 4"/>
+<g fill="#703911" text-anchor="middle" font-family="Georgia,serif" font-style="italic"><text x="59" y="73" font-size="36">P<tspan font-size="19">&amp;</tspan>P</text></g>
+<path fill="none" stroke="#894414" stroke-width="2" d="M60 43Q40 42 39 30Q51 30 60 43Q50 35 60 22Q70 35 60 43Q69 30 81 30Q80 42 60 43M39 81Q60 97 81 81M56 84L60 79L64 84L60 89Z"/>
+</svg>
