@@ -13,48 +13,68 @@
 <meta property="og:image" content="https://pooja-prateek-invite.vercel.app/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" href="crest.svg"><link rel="stylesheet" href="style.css">
-<script defer src="wedding.js"></script><script defer src="app.js"></script>
+<script defer src="wedding.js"></script><script defer src="royal.js"></script>
 </head>
 <body>
+<div id="world" aria-hidden="true">
+<div class="view day"><i></i></div>
+<div class="view sunset"><i></i></div>
+<div class="view dusk"><i></i></div>
+<div class="wash"></div>
+</div>
 <header id="gate">
 <div class="panel">
 <div class="scene"><div class="facade"></div><div class="doors"><i></i><i></i></div></div>
 <div class="veil"></div>
-<div class="inscription" lang="hi">शुभ विवाह</div>
+
 <a id="enter" href="#couple"><img src="crest.svg" alt="P &amp; P"><span>
 <small lang="hi">सप्रेम निमंत्रण</small>
 <h1 class="names">Pooja <em>&amp;</em> Prateek</h1>
 <b class="date">Wedding Date</b>
-<strong>✧　 Tap to Open　 ✧</strong></span></a>
-<a href="#couple" id="skip">Skip introduction</a>
+<strong>Open invitation</strong></span></a>
+<a href="#couple" id="skip">Skip intro</a>
 </div>
 </header>
+<canvas id="air" aria-hidden="true"></canvas>
 <main>
-<nav aria-label="Invitation">
+<nav aria-label="Invitation"><i id="progress"></i>
 <a href="#couple"><img src="crest.svg" width="40" height="40" alt="Pooja and Prateek"></a>
 <a href="#events" data-hi="कार्यक्रम">Events</a><a href="#venue" data-hi="स्थान">Venue</a>
 <a href="#family" data-hi="परिवार">Family</a>
 <button id="language" hidden>हिन्दी</button><button id="music" aria-label="Play music" aria-pressed="false" hidden>♫</button>
 </nav>
 <section id="couple" tabindex="-1">
-<div class="flourish">❧　✧　☙</div>
+<div class="copy">
+<small lang="hi">शुभ विवाह</small>
+<h2 class="names">Pooja <em>&amp;</em> Prateek</h2>
+<h3 class="date">Wedding Date</h3>
+<a class="scroll" href="#bless" aria-label="Scroll to blessings">⌄</a>
+</div>
+</section>
+<section id="bless">
+<div class="copy">
+<svg class="lotus" viewBox="0 0 240 96" aria-hidden="true">
+<g stroke="currentColor" stroke-width="1.4" fill="#b9575544">
+<path d="M120 80Q87 55 120 10Q153 55 120 80Z"/>
+<path d="M120 80Q78 80 77 27Q112 39 120 80ZM120 80Q162 80 163 27Q128 39 120 80Z"/>
+<path d="M120 80Q75 90 52 49Q98 49 120 80ZM120 80Q165 90 188 49Q142 49 120 80Z"/>
+<path d="M5 80H235M95 87H145"/>
+</g></svg>
 <h3 lang="hi" id="blessing">॥ श्री गणेशाय नमः ॥</h3>
 <p data-hi="ईश्वर और बड़ों के आशीर्वाद से, हम आपको हमारे शुभ विवाह में सपरिवार सादर आमंत्रित करते हैं।">With the blessings of our elders, we invite you and your family to celebrate our wedding.</p>
-<h2 class="names">Pooja <em>&amp;</em> Prateek</h2>
-<img class="portrait" src="couple.webp" alt="A painted Marwari bride and groom in a palace courtyard">
-<h3 class="date">Wedding Date</h3><p id="city">Wedding City</p>
 <div id="count" role="timer"></div><div id="calendar"></div>
+</div>
 </section>
 <section id="events" class="dark">
 <small lang="hi">मंगल उत्सव</small>
 <h2 data-hi="विवाह कार्यक्रम">The Festivities</h2>
-<div class="flourish">❧　✧　☙</div>
+
 <div id="schedule"><p data-hi="विवाह कार्यक्रम का विवरण शीघ्र साझा करेंगे।">We’ll share the celebration schedule here once our families have confirmed the timings.</p></div>
 </section>
 <section id="venue">
 <small lang="hi">पधारो सा</small>
 <h2 data-hi="विवाह स्थल">The Venue</h2>
-<h3 id="place">Wedding Venue</h3><p id="address">Venue Address</p><div id="directions"></div>
+<p id="city">Wedding City</p><h3 id="place">Wedding Venue</h3><p id="address">Venue Address</p><div id="directions"></div>
 <div id="travel" hidden><h3 data-hi="यात्रा और ठहराव">Travel &amp; Stay</h3><p></p></div>
 </section>
 <section id="family">
@@ -64,7 +84,7 @@
 <div id="relatives"></div>
 </section>
 <footer>
-<img src="night.webp" loading="lazy" alt="A mandap lit by lamps beside a moonlit palace">
+<img class="signet" src="crest.svg" alt="P and P">
 <section><h2 lang="hi">पधारो म्हारे आंगण</h2>
 <p data-hi="आपकी उपस्थिति और आशीर्वाद से हमारा उत्सव पूर्ण होगा।">Your presence and blessings would make our celebrations complete.</p>
 <h3 class="names">Pooja &amp; Prateek</h3>
@@ -73,4 +93,4 @@
 <a href="#gate" id="replay" data-hi="पुनः देखें">Replay invitation</a></div></section>
 </footer>
 </main>
-</body></html>
+<script src="motion.js" defer></script></body></html>
