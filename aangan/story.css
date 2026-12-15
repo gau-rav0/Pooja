@@ -1,0 +1,79 @@
+@font-face{font-family:Pen;src:url(../script.woff2);font-display:swap}
+@font-face{font-family:Serif;src:url(../latin.woff2);font-display:swap}
+@font-face{font-family:Hindi;src:url(../devanagari.woff2);font-display:swap}
+:root{--gold:#ffdc9a;--ivory:#fff6df;--wine:#55142b;--deep:#091c2b;--arch:0;--dark:0;--blue:0;--travel:0;scroll-behavior:smooth}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--deep);color:var(--ivory);margin:0;text-align:center;font:21px/1.4 Serif,Hindi,serif}
+.stage,.stage>*{position:absolute;inset:0;pointer-events:none}
+.stage{position:fixed;overflow:hidden;isolation:isolate}
+.sky{background:linear-gradient(#bd593f,#ffdbac 26%,#f1a16a 37%,#075054 70%,#101423)}
+.horizon{background:url(../lake.webp) center center /cover;top:0;height:100%;mask-image:linear-gradient(transparent,#000 16%,#000 76%,transparent);transform:translate3d(calc(var(--travel)*-6%),0,0) scale(1.14)}
+.twilight{background:linear-gradient(#121340 0%,#552357ab 41%,#12395fb3 55%,#082740 80%);mix-blend-mode:multiply;opacity:var(--blue)}
+#water{width:100%;height:100%}
+.shade{background:linear-gradient(#22051522,transparent 22% 42%,#260c1770 55%,#240a1de6 77%,#170e21fa);background-color:rgba(15,7,25,var(--dark))}
+.arch{width:100%;height:100%;transform:scale(calc(1 + var(--arch)*1.3));opacity:calc(1 - var(--arch));filter:drop-shadow(0px 8px 9px #330d0d50)}
+.chain{position:absolute;inset:0 auto auto 17%;width:28px;height:22%;transform-origin:top;animation:sway 5s ease-in-out infinite alternate;opacity:calc(1 - var(--arch))}
+.chain:before{content:'';display:block;width:2px;height:100%;margin:auto;background:repeating-linear-gradient(#ffe6a1 0 4px,#93522d 4px 6px);box-shadow:1px 0 #965224}
+.chain:after{content:'';display:block;height:42px;background:radial-gradient(#fff9c7 7%,#fdad43 36%,#8f4318 55%,#f4d08d 59% 66%,#7a321b 70%);clip-path:polygon(50% 0,65% 15%,100% 25%,87% 31%,82% 70%,95% 78%,62% 85%,50% 100%,38% 85%,5% 78%,18% 70%,13% 31%,0 25%,35% 15%)}
+.right{left:auto;right:17%;animation-delay:-3s}
+@keyframes sway{from{rotate:-3deg}to{rotate:3deg}}
+a,button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;font:500 13px/1.4 system-ui,sans-serif;color:inherit;text-decoration:none;cursor:pointer;padding:8px 14px;letter-spacing:.035em;border-radius:30px;transition:background .2s,transform .2s}
+button:active,a:active{transform:scale(.95)}
+:focus-visible{outline:3px solid #f0ad41;outline-offset:3px}
+nav{position:fixed;z-index:5;top:max(12px,env(safe-area-inset-top));right:clamp(15px,3vw,45px);display:flex;align-items:center;background:#300b21bd;border:1px solid #ffd48073;backdrop-filter:blur(10px);border-radius:35px;color:var(--ivory)}
+nav button{min-width:44px;padding:8px 11px}
+#sound{font-size:20px;position:relative}
+#sound[aria-pressed=false]:after{content:'';position:absolute;width:21px;height:1px;rotate:-48deg;background:currentColor}
+section,footer{position:relative;display:grid;place-items:center;padding:85px 7vw 48px;min-height:100svh}
+#welcome{align-items:end;padding:0 4vw max(7svh,30px);min-height:max(560px,100svh)}
+.intro,.ritual,.pair{width:100%}
+.intro{animation:invite 1.15s ease-out both}
+@keyframes invite{from{opacity:0;transform:translateY(16px)}}
+.kicker,#invocation{color:var(--gold);font:400 clamp(19px,3svh,28px) Hindi,serif;letter-spacing:.05em}
+.names{font:400 min(14vw,9svh,114px)/1.24 Pen,Hindi,serif;margin:12px 0;text-shadow:0 3px 22px #33030d}
+i{font:italic .6em Georgia,serif;color:var(--gold)}
+p{margin:8px auto 22px;max-width:34ch;text-wrap:balance}
+#when:empty{display:none}
+.gold{color:#431025;background:linear-gradient(110deg,#eac185,#fff3c7 45%,#eec180);outline:1px solid #ffe0a4aa;outline-offset:3px;padding:14px 29px;font-weight:600;margin:5px}
+#again,#change{display:flex;margin:auto}
+h2{font:400 clamp(38px,6vw,70px)/1.05 Serif,Hindi,serif;letter-spacing:-.025em;text-wrap:balance;margin:16px 0}
+.portrait{width:min(77vw,36svh);margin:8px auto 36px;aspect-ratio:.77;overflow:hidden;border-radius:50% 50% 6px 6px/39% 39% 6px 6px;outline:1px solid var(--gold);outline-offset:7px;border:2px solid #ffdf95}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.message{margin:auto;max-width:490px}
+.next,#visit,footer a{color:var(--gold);border-bottom:1px solid #ffde9388;border-radius:0}
+#wishes{align-items:end;padding:80px 4vw max(6svh,30px)}
+.choices{display:flex;justify-content:center;gap:7px;margin:15px auto 24px}
+.choices button{border:1px solid #ffe2af80;padding:8px clamp(9px,2vw,20px)}
+.choices [aria-pressed=true]{background:#ffdfa329;border-color:var(--gold);color:var(--gold)}
+small{font:12px system-ui;display:block;color:#f9e0c9;margin:18px auto 0}
+footer{min-height:75svh;display:flex;flex-direction:column;align-items:center;justify-content:end;padding-bottom:10svh}
+footer img{margin-bottom:18px}
+footer .names{font-size:min(11vw,72px)}
+dialog{width:min(92vw,460px);max-height:85svh;background:#fff4d9;border:4px double #b17b34;color:var(--wine);padding:42px 24px 24px;overflow-wrap:anywhere}
+dialog::backdrop{background:#100516b8;backdrop-filter:blur(6px)}
+dialog h2{font-size:38px}
+form{position:absolute;top:0;right:3px}form button{font-size:24px}
+#plan a,#visit{color:#075351;border-bottom:1px solid}
+#plan article{border-top:1px solid #cba461;padding:12px}
+#plan p{margin:6px auto}
+@media(min-aspect-ratio:1/1){
+.arch{height:120%;width:104%;left:-2%}
+.chain{height:25%}
+.pair{display:flex;align-items:center;max-width:1050px;gap:6vw}
+.portrait{width:42%;max-height:72svh}
+.message{flex:1}
+.shade{background-image:linear-gradient(#250e2355,transparent 25%,#350d2130 42%,#270c1ee8 80%,#150d23)}
+}
+@media(max-aspect-ratio:3/4){
+.horizon{width:150%;left:-18%;height:78%;top:3%;background-position:40% center}
+.chain{height:21%}
+}
+@media(max-height:680px){.names{font-size:min(13vw,62px)}p{font-size:18px}.kicker{font-size:18px}#wishes{min-height:680px}}
+@media(max-width:355px){.choices button{font-size:12px;padding-inline:7px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a,button,small{font-family:system-ui,Hindi,sans-serif}
+#sound svg{width:20px;height:20px}
+#plan small{color:var(--wine)}
+#visit{color:#075351}
+@media(max-width:360px){.choices button{padding-inline:7px;letter-spacing:0}}

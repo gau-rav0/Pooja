@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aangan • Pooja &amp; Prateek</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#41121f">
+<meta property="og:title" content="Pooja &amp; Prateek · Light a diya with us">
+<meta property="og:image" content="https://pooja-prateek-invite.vercel.app/share.jpg">
+<link rel="icon" href="../crest.svg">
+<link rel="preload" as="image" href="../lake.webp">
+<link rel="stylesheet" href="story.css">
+<script defer src="../wedding.js"></script>
+<script defer src="story.js"></script>
+</head>
+<body>
+<div class="stage" aria-hidden="true">
+ <div class="sky"></div><div class="horizon"></div><div class="twilight"></div>
+ <canvas id="water"></canvas>
+ <div class="shade"></div>
+ <svg class="arch" viewBox="0 0 420 860" preserveAspectRatio="none">
+ <defs>
+ <pattern id="silk" width="32" height="42" patternUnits="userSpaceOnUse"><rect width="32" height="42" fill="#581629"/><path fill="none" stroke="#c07755" opacity=".48" stroke-width=".7" d="M16 0Q16 12 32 21Q16 30 16 42Q16 30 0 21Q16 12 16 0Z"/><path d="M16 12Q22 20 16 22Q10 20 16 12M16 25Q5 25 8 19Q12 19 16 25Q27 25 24 19Q20 19 16 25" fill="#d7a563" opacity=".48"/></pattern>
+ <path id="edge" d="M9 870V236Q-2 202 27 192Q7 149 53 138Q43 99 90 101Q94 64 138 72Q152 48 182 49Q203 43 210 25Q217 43 238 49Q268 48 282 72Q326 64 330 101Q377 99 367 138Q413 149 393 192Q422 202 411 236V870H430V-10H-10V870Z"/>
+ </defs>
+ <use href="#edge" fill="url(#silk)" stroke="#6c2c25" stroke-width="13"/>
+ <use href="#edge" fill="url(#silk)" stroke="#f4cd86" stroke-width="9"/>
+ <use href="#edge" fill="url(#silk)" stroke="#8b462c" stroke-width="6"/>
+ <use href="#edge" fill="url(#silk)" stroke="#f8d891" stroke-dasharray="1 3" stroke-width="2"/>
+ </svg>
+ <div class="chain left"></div><div class="chain right"></div>
+</div>
+<nav hidden><button id="lang">हिन्दी</button><button id="sound" aria-pressed="false" aria-label="Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V6L20 3V15M9 9L20 6" stroke="currentColor" stroke-width="2" fill="none"/><g fill="currentColor"><ellipse cx="6" cy="17" rx="4" ry="3"/><ellipse cx="17" cy="15" rx="4" ry="3"/></g></svg></button><button id="info" data-hi="विवरण">Details</button></nav>
+<main>
+<section id="welcome">
+ <div class="intro">
+ <div class="kicker" lang="hi">पधारो म्हारे आंगण</div>
+ <h1 class="names">Pooja <i>&amp;</i> Prateek</h1>
+ <p id="subtitle" data-hi="हमारे विवाह में आपका स्वागत है">You’re invited to our wedding</p>
+ <p id="when"></p>
+ <a href="#vows" class="gold" id="start" data-hi="निमंत्रण खोलें">Open invitation</a>
+ <a href="#wishes" id="again" hidden data-hi="मेरा दीप देखें">See my diya</a>
+ </div>
+</section>
+<section id="vows">
+ <div class="pair">
+ <div class="portrait"><img alt="Illustrated Marwari wedding couple" src="../couple.webp" loading="lazy"></div>
+ <div class="message">
+ <div id="invocation" lang="hi"></div>
+ <h2 data-hi="दो परिवार, एक आँगन">Two families, one courtyard</h2>
+ <p data-hi="बड़ों के आशीर्वाद से, हम आपको सपरिवार अपने विवाह में सादर आमंत्रित करते हैं।">With the blessings of our elders, we invite you and your family to celebrate our wedding.</p>
+ <a href="#wishes" class="next" data-hi="एक दीप जलाएँ ↓">Light a diya ↓</a>
+ </div></div>
+</section>
+<section id="wishes">
+ <div class="ritual">
+ <span class="kicker" lang="hi">शुभकामनाएँ</span>
+ <h2 id="wishTitle" data-hi="हमारे लिए एक दीप जलाएँ">Light a diya for us</h2>
+ <p id="line" aria-live="polite" data-hi="अपने दीप के लिए एक कामना चुनें।">Choose a wish to send across the lake.</p>
+ <div class="choices" role="group" aria-label="Choose a wish">
+ <button data-w="0" aria-pressed="true" data-hi="प्रेम">Love</button><button data-w="1" aria-pressed="false" data-hi="आनंद">Joy</button><button data-w="2" aria-pressed="false" data-hi="साथ">Togetherness</button>
+ </div>
+ <button id="light" class="gold" data-hi="दीप जलाएँ">Light my diya</button>
+ <button id="save" class="gold" hidden data-hi="चित्र सहेजें">Save keepsake</button>
+ <button id="change" hidden data-hi="कामना बदलें">Change wish</button>
+ <small id="privacy" data-hi="यह स्मृति केवल इसी ब्राउज़र में रहेगी।">A private keepsake on this browser.</small>
+ </div>
+</section>
+<footer>
+ <img src="../crest.svg" width="58" height="58" alt="">
+ <p data-hi="आपके आने से ही हमारा उत्सव पूरा होगा।">Our celebration is complete when you’re here.</p>
+ <div class="names">Pooja <i>&amp;</i> Prateek</div>
+ <a href="#welcome" data-hi="फिर से देखें ↑">Back to the lake ↑</a>
+</footer>
+</main>
+<dialog id="details" aria-labelledby="heading">
+ <form method="dialog"><button aria-label="Close">×</button></form>
+ <h2 id="heading" data-hi="विवाह का विवरण">Wedding details</h2>
+ <div id="plan"></div>
+ <a id="visit" href="#wishes" data-hi="दीप तक जाएँ">Visit the diyas ↓</a>
+</dialog>
+<noscript><style>#wishes,.next{display:none}</style></noscript>
+</body></html>
