@@ -16,3 +16,6 @@ Publish the static site to the existing Vercel project pooja-prateek-wedding. Gi
 
 ## Rang Mahal
 Visit /rangmahal/ for the second invitation. Both pages load wedding.js. Royal Palace uses royal.js and motion.js. Rang Mahal uses app.js. Theme artwork stays separate. The four sample ceremony cards only appear in preview with an empty confirmed schedule. Set invocation to an empty string to hide the prayer. Review both translations with the families. The square, status and share JPEGs are preview stationery and should be regenerated with final details. Run rm_test.py alongside smoke.py. Deploy the root directory with vercel.json and both sets of static assets.
+
+## Rajwada
+rajwada/ is the final invitation, a self-contained static site. Deploy it as its own Vercel project with the root directory set to `rajwada` and no build step. Names, dates, functions and the venue are in the `window.__RJ` block of rajwada/index.html. Images, fonts and the song are in rajwada/a/.
